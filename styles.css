@@ -92,11 +92,9 @@ ul{margin:0;padding:0;list-style:none}
   border-bottom:1px solid rgba(255,255,255,.06);
 }
 .nav-inner{display:flex;align-items:center;gap:22px;height:74px}
-.brand{display:flex;align-items:center;gap:11px;font-weight:900;font-size:20px}
-.mark{width:40px;height:40px;flex:0 0 auto;display:block}
-.mark svg{width:100%;height:100%}
-.mark.sm{width:30px;height:30px}
-.brand-txt{display:flex;align-items:baseline;gap:8px}
+.brand{display:flex;align-items:center;gap:12px}
+.logo{height:38px;width:auto;display:block;flex:0 0 auto}
+.logo-sm{height:26px;width:auto;display:block;flex:0 0 auto}
 .brand-sub{font-size:13px;font-weight:600;color:var(--muted-2);letter-spacing:0}
 .links{display:flex;gap:26px;margin-inline-start:auto;font-size:15.5px;font-weight:600;color:var(--muted)}
 .links a{padding:6px 0;border-bottom:1px solid transparent;transition:color .16s,border-color .16s}
@@ -264,6 +262,7 @@ ul{margin:0;padding:0;list-style:none}
   body{font-size:16px}
   .nav-inner{height:auto;flex-wrap:wrap;gap:6px 12px;padding-top:10px;padding-bottom:8px}
   .brand-sub{display:none}
+  .logo{height:32px}
   .nav .btn-sm{order:2;padding:9px 15px;font-size:14px;margin-inline-start:auto}
   .links{order:3;display:flex;width:100%;justify-content:space-between;gap:8px;font-size:14px;margin:0;color:#A9B4CC}
   .links a{padding:4px 0}
