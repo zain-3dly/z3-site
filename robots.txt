@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://zain-3dly.github.io/z3-site/sitemap.xml
