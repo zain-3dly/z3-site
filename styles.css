@@ -195,7 +195,7 @@ ul{margin:0;padding:0;list-style:none}
 .sec-head p{color:var(--muted);font-size:17px}
 
 /* cards */
-.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
 .card{
   position:relative;
   background:linear-gradient(180deg,rgba(255,255,255,.05),rgba(255,255,255,.02));
@@ -257,6 +257,9 @@ ul{margin:0;padding:0;list-style:none}
   .hero-inner{grid-template-columns:1fr;gap:48px}
   .hero-art{max-width:520px}
   .grid-feat{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:900px){
+  .cards{grid-template-columns:1fr}
 }
 @media (max-width:760px){
   body{font-size:16px}
